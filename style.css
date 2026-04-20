@@ -1,0 +1,26 @@
+@charset "utf-8";
+body{
+    background-color: #ffb6c1;
+}
+h1{
+    color: #660033;
+}
+h3{
+    color: #6600ff;
+}
+h4{
+    color: #008000;
+}
+p{
+    color: #00cd7b;
+}
+img{
+    height: 200px;
+    width: 400px;
+    object-fit: cover;
+}
+.fav{
+    text-align: center;
+    width: 400px;
+    margin: 0 auto;
+}
